@@ -42,11 +42,18 @@ export const departments: Dept[] = [
     url: "https://reel.sagadoglabs.com",
     status: "check",
   },
+  {
+    slug: "chorale",
+    name: "Chorale",
+    title: "Harmony & Ear Training",
+    blurb: "Name the chords, hear the cadences, and tap or sing Bach’s bass line, across 331 four-part chorales.",
+    url: "https://chorale.sagadoglabs.com",
+    status: "check",
+  },
 ];
 
 export const planned: Dept[] = [
   { slug: "neuma", name: "Neuma", title: "Reading Square-Note Notation", blurb: "Read the four-line staff and square neumes with confidence.", status: "coming" },
-  { slug: "chorale", name: "Chorale", title: "Harmony & Ear Training", blurb: "Hear four parts, name the chords, sing the bass — with Bach chorales.", status: "coming" },
 ];
 
 export type Lesson = { label: string; dept: string; href: string };
@@ -71,7 +78,7 @@ export const levels: Level[] = [
     lessons: [
       { label: "Your part in a four-voice motet", dept: "Polyphony", href: "https://polyphony.sagadoglabs.com" },
       { label: "Switch voices: sing alto, then tenor", dept: "Polyphony", href: "https://polyphony.sagadoglabs.com" },
-      { label: "Intervals and simple harmony", dept: "Chorale", href: "#departments" },
+      { label: "Intervals and simple harmony", dept: "Chorale", href: "https://chorale.sagadoglabs.com" },
       { label: "Chant in the modes", dept: "Cantus", href: "https://cantus.sagadoglabs.com" },
     ],
   },

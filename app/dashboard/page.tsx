@@ -10,7 +10,7 @@ export const dynamic = "force-dynamic";
 const KIND: Record<string, string> = {
   practice: "Practiced", sing: "Sang in tune", singback: "Sing-back", mastered: "Mastered", listen: "Listened to",
 };
-const DEPT: Record<string, string> = { cantus: "Cantus", polyphony: "Polyphony", etude: "Etude", reel: "Reel" };
+const DEPT: Record<string, string> = { cantus: "Cantus", polyphony: "Polyphony", etude: "Etude", reel: "Reel", chorale: "Chorale" };
 const ROMAN = ["I", "II", "III"];
 
 function when(iso: string) {
