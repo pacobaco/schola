@@ -2,8 +2,13 @@
   "name": "schola",
   "version": "0.1.0",
   "private": true,
-  "scripts": { "dev": "next dev", "build": "next build", "start": "next start" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
   "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
     "@vercel/analytics": "^2.0.1",
     "next": "16.5.1",
     "react": "19.3.1",

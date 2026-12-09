@@ -30,6 +30,7 @@ export default async function Home() {
           <a href="#curriculum">Curriculum</a>
           <a href="#how">How it works</a>
           <a href="#membership">Membership</a>
+          <a href="/dashboard" className="nav-cta">My progress</a>
         </nav>
       </header>
 
