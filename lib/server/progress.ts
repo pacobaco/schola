@@ -1,6 +1,6 @@
 import { q } from "./db";
 
-export const SITES = ["cantus", "polyphony", "etude"] as const;
+export const SITES = ["cantus", "polyphony", "etude", "reel"] as const;
 export type Site = (typeof SITES)[number];
 
 type Ev = {

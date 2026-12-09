@@ -9,6 +9,7 @@ const ALLOWED = new Set([
   "https://cantus.sagadoglabs.com",
   "https://polyphony.sagadoglabs.com",
   "https://etude.sagadoglabs.com",
+  "https://reel.sagadoglabs.com",
   "https://sagadoglabs.com",
   "https://www.sagadoglabs.com",
   ...(process.env.SCHOLA_EXTRA_ORIGINS ?? "").split(",").map((s) => s.trim()).filter(Boolean),

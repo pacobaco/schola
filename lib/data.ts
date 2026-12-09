@@ -34,12 +34,19 @@ export const departments: Dept[] = [
     url: "https://etude.sagadoglabs.com",
     status: "check",
   },
+  {
+    slug: "reel",
+    name: "Reel",
+    title: "Irish Traditional Music",
+    blurb: "Jigs, reels, hornpipes and airs on whistle, fiddle or flute, learned by ear one phrase at a time.",
+    url: "https://reel.sagadoglabs.com",
+    status: "check",
+  },
 ];
 
 export const planned: Dept[] = [
   { slug: "neuma", name: "Neuma", title: "Reading Square-Note Notation", blurb: "Read the four-line staff and square neumes with confidence.", status: "coming" },
   { slug: "chorale", name: "Chorale", title: "Harmony & Ear Training", blurb: "Hear four parts, name the chords, sing the bass — with Bach chorales.", status: "coming" },
-  { slug: "reel", name: "Reel", title: "Irish Traditional Music", blurb: "Jigs, reels and airs, learned by ear one bar at a time.", status: "coming" },
 ];
 
 export type Lesson = { label: string; dept: string; href: string };
