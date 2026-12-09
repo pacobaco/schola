@@ -120,7 +120,7 @@ a { color: var(--rubric); text-underline-offset: .18em; }
 .auth-form label { font-weight: 600; font-size: .9rem; }
 .auth-form input[type=email] { padding: .8rem .9rem; border: 1px solid var(--line); background: #fff; font: inherit; border-radius: 2px; }
 .auth-form input[type=email]:focus { outline: 2px solid var(--gold); }
-.auth-form .btn { cursor: pointer; }
+.auth-form .btn { cursor: pointer; font-family: inherit; }
 .auth-note { font-size: .85rem; color: var(--ink-soft); margin: .4rem 0 0; text-align: center; }
 .auth-err { color: var(--rubric); background: #f6e1dc; padding: .6rem .8rem; border-radius: 2px; font-size: .92rem; }
 .auth-sent h2 { font-size: 1.8rem; color: var(--wine2); margin-bottom: .4rem; }
